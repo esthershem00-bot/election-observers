@@ -1,4 +1,3 @@
-
 A decentralized platform enabling NGOs and certified organizations to verify election processes and submit immutable evidence to the blockchain. This system provides transparent, tamper-proof election monitoring through on-chain verification mechanisms.
 
 ## Overview
